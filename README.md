@@ -1,5 +1,3 @@
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mangunea&" alt="mangunea" /></p>
-
 <p align="center">
   <img src="banner.jpg" alt="Alessandra Mangune" width="100%">
 </p>
