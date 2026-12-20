@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Alessandra Mangune" width="100%">
+  <img src="banner.jpg" alt="Alessandra Mangune" width="100%">
 </p>
 
 <h2 align="center">About</h2>
