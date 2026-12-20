@@ -2,11 +2,9 @@
   <img src="banner.jpg" alt="Alessandra Mangune" width="100%">
 </p>
 
-<h1 align="center">Alessandra</h2>
+<h1 align="center">Hey, I'm Alessandra!</h2>
 
-<h2 align="center">About</h2>
-
-Third-year Computer Science student at Sheridan College (Cloud Computing specialization), graduating 2028. I build and deploy backend and cloud projects: serverless APIs on AWS, containerized apps, and CI/CD pipelines. Based in Ontario, Canada.
+I'm a third-year Computer Science student at Sheridan College (Cloud Computing specialization), graduating 2028. I build and deploy backend and cloud projects: serverless APIs on AWS, containerized apps, and CI/CD pipelines. Based in Ontario, Canada.
 
 <br>
 
