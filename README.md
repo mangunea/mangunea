@@ -2,7 +2,7 @@
   <img src="banner.jpg" alt="Alessandra Mangune" width="100%">
 </p>
 
-# Alex
+<h1 align="center">Alessandra</h2>
 
 <h2 align="center">About</h2>
 
