@@ -18,13 +18,8 @@ I'm a third-year Computer Science student at Sheridan College (Cloud Computing s
 - **CI/CD Pipeline:** Builds and pushes a Docker image on every push to main (Node.js, GitHub Actions)
 - **Kubernetes Deployment:** Containerized Flask app with replica scaling and self-healing tests
 
-<h2 align="center">My Contributions</h2>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/mangunea" alt="Alessandra's GitHub contribution chart" width="100%">
-</p>
-
-<h2 align="center">Languages and Tools</h2>
+<h2 align="center">Some Languages and Tools I use</h2>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
