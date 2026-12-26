@@ -6,13 +6,23 @@
 
 I'm a third-year Computer Science student at Sheridan College (Cloud Computing specialization), graduating 2028. I build and deploy backend and cloud projects: serverless APIs on AWS, containerized apps, and CI/CD pipelines. I also like making games. Based in Ontario, Canada.
 
-<h2 align="center">Featured Projects</h2>
+<h2 align="center">Pinned Projects</h2>
 
-- **[2D Cat Game](https://github.com/mangunea/kitty-game-project):** Godot and C#, with original sprites I made in Paint
-- **[Snake Game](https://github.com/mangunea/SnakeGame):** Built from scratch in Java with libGDX
+<p align="center">
+  <a href="https://github.com/mangunea/kitty-game-project"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mangunea&repo=kitty-game-project" alt="2D Cat Game"></a>
+  <a href="https://github.com/mangunea/SnakeGame"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mangunea&repo=SnakeGame" alt="Snake Game"></a>
+</p>
+
+**More projects**
 - **Campus Service-Request Tracker:** Serverless API for reporting IT issues (Python, AWS Lambda, DynamoDB)
 - **CI/CD Pipeline:** Builds and pushes a Docker image on every push to main (Node.js, GitHub Actions)
 - **Kubernetes Deployment:** Containerized Flask app with replica scaling and self-healing tests
+
+<h2 align="center">My Contributions</h2>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/mangunea" alt="Alessandra's GitHub contribution chart" width="100%">
+</p>
 
 <h2 align="center">Languages and Tools</h2>
 
